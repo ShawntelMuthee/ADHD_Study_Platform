@@ -1,0 +1,825 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D03A24482F732BDA0049A3AA /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = D03A24472F732BDA0049A3AA /* FirebaseAnalytics */; };
+		D03A244A2F732BDA0049A3AA /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = D03A24492F732BDA0049A3AA /* FirebaseAuth */; };
+		D03A244C2F732BDA0049A3AA /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = D03A244B2F732BDA0049A3AA /* FirebaseDatabase */; };
+		D03A244E2F732BDA0049A3AA /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = D03A244D2F732BDA0049A3AA /* FirebaseFirestore */; };
+		D03A24502F732BDA0049A3AA /* FirebaseInAppMessaging-Beta in Frameworks */ = {isa = PBXBuildFile; productRef = D03A244F2F732BDA0049A3AA /* FirebaseInAppMessaging-Beta */; };
+		D03A24522F732BDA0049A3AA /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = D03A24512F732BDA0049A3AA /* FirebaseStorage */; };
+		D03A24662F7337640049A3AA /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D03A24652F7337640049A3AA /* WidgetKit.framework */; };
+		D03A24682F7337640049A3AA /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D03A24672F7337640049A3AA /* SwiftUI.framework */; };
+		D03A24772F7337690049A3AA /* FocusWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = D03A24632F7337640049A3AA /* FocusWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D03A24042F7318750049A3AA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D03A23EE2F73186E0049A3AA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D03A23F52F73186E0049A3AA;
+			remoteInfo = ADHD_Project;
+		};
+		D03A240E2F7318750049A3AA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D03A23EE2F73186E0049A3AA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D03A23F52F73186E0049A3AA;
+			remoteInfo = ADHD_Project;
+		};
+		D03A24752F7337690049A3AA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D03A23EE2F73186E0049A3AA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D03A24622F7337640049A3AA;
+			remoteInfo = FocusWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		D03A247C2F7337690049A3AA /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				D03A24772F7337690049A3AA /* FocusWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		D03A23F62F73186E0049A3AA /* ADHD_Project.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ADHD_Project.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D03A24032F7318750049A3AA /* ADHD_ProjectTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ADHD_ProjectTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D03A240D2F7318750049A3AA /* ADHD_ProjectUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ADHD_ProjectUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D03A24632F7337640049A3AA /* FocusWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = FocusWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		D03A24652F7337640049A3AA /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		D03A24672F7337640049A3AA /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		D03A24782F7337690049A3AA /* Exceptions for "FocusWidget" folder in "FocusWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = D03A24622F7337640049A3AA /* FocusWidgetExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		D03A23F82F73186E0049A3AA /* ADHD_Project */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ADHD_Project;
+			sourceTree = "<group>";
+		};
+		D03A24062F7318750049A3AA /* ADHD_ProjectTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ADHD_ProjectTests;
+			sourceTree = "<group>";
+		};
+		D03A24102F7318750049A3AA /* ADHD_ProjectUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ADHD_ProjectUITests;
+			sourceTree = "<group>";
+		};
+		D03A24692F7337640049A3AA /* FocusWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				D03A24782F7337690049A3AA /* Exceptions for "FocusWidget" folder in "FocusWidgetExtension" target */,
+			);
+			path = FocusWidget;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D03A23F32F73186E0049A3AA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D03A244C2F732BDA0049A3AA /* FirebaseDatabase in Frameworks */,
+				D03A244E2F732BDA0049A3AA /* FirebaseFirestore in Frameworks */,
+				D03A24482F732BDA0049A3AA /* FirebaseAnalytics in Frameworks */,
+				D03A244A2F732BDA0049A3AA /* FirebaseAuth in Frameworks */,
+				D03A24502F732BDA0049A3AA /* FirebaseInAppMessaging-Beta in Frameworks */,
+				D03A24522F732BDA0049A3AA /* FirebaseStorage in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D03A24002F7318750049A3AA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D03A240A2F7318750049A3AA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D03A24602F7337640049A3AA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D03A24682F7337640049A3AA /* SwiftUI.framework in Frameworks */,
+				D03A24662F7337640049A3AA /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D03A23ED2F73186E0049A3AA = {
+			isa = PBXGroup;
+			children = (
+				D03A23F82F73186E0049A3AA /* ADHD_Project */,
+				D03A24062F7318750049A3AA /* ADHD_ProjectTests */,
+				D03A24102F7318750049A3AA /* ADHD_ProjectUITests */,
+				D03A24692F7337640049A3AA /* FocusWidget */,
+				D03A24642F7337640049A3AA /* Frameworks */,
+				D03A23F72F73186E0049A3AA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D03A23F72F73186E0049A3AA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D03A23F62F73186E0049A3AA /* ADHD_Project.app */,
+				D03A24032F7318750049A3AA /* ADHD_ProjectTests.xctest */,
+				D03A240D2F7318750049A3AA /* ADHD_ProjectUITests.xctest */,
+				D03A24632F7337640049A3AA /* FocusWidgetExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D03A24642F7337640049A3AA /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				D03A24652F7337640049A3AA /* WidgetKit.framework */,
+				D03A24672F7337640049A3AA /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D03A23F52F73186E0049A3AA /* ADHD_Project */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D03A24172F7318750049A3AA /* Build configuration list for PBXNativeTarget "ADHD_Project" */;
+			buildPhases = (
+				D03A23F22F73186E0049A3AA /* Sources */,
+				D03A23F32F73186E0049A3AA /* Frameworks */,
+				D03A23F42F73186E0049A3AA /* Resources */,
+				D03A247C2F7337690049A3AA /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D03A24762F7337690049A3AA /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D03A23F82F73186E0049A3AA /* ADHD_Project */,
+			);
+			name = ADHD_Project;
+			packageProductDependencies = (
+				D03A24472F732BDA0049A3AA /* FirebaseAnalytics */,
+				D03A24492F732BDA0049A3AA /* FirebaseAuth */,
+				D03A244B2F732BDA0049A3AA /* FirebaseDatabase */,
+				D03A244D2F732BDA0049A3AA /* FirebaseFirestore */,
+				D03A244F2F732BDA0049A3AA /* FirebaseInAppMessaging-Beta */,
+				D03A24512F732BDA0049A3AA /* FirebaseStorage */,
+			);
+			productName = ADHD_Project;
+			productReference = D03A23F62F73186E0049A3AA /* ADHD_Project.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D03A24022F7318750049A3AA /* ADHD_ProjectTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D03A241A2F7318750049A3AA /* Build configuration list for PBXNativeTarget "ADHD_ProjectTests" */;
+			buildPhases = (
+				D03A23FF2F7318750049A3AA /* Sources */,
+				D03A24002F7318750049A3AA /* Frameworks */,
+				D03A24012F7318750049A3AA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D03A24052F7318750049A3AA /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D03A24062F7318750049A3AA /* ADHD_ProjectTests */,
+			);
+			name = ADHD_ProjectTests;
+			packageProductDependencies = (
+			);
+			productName = ADHD_ProjectTests;
+			productReference = D03A24032F7318750049A3AA /* ADHD_ProjectTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D03A240C2F7318750049A3AA /* ADHD_ProjectUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D03A241D2F7318750049A3AA /* Build configuration list for PBXNativeTarget "ADHD_ProjectUITests" */;
+			buildPhases = (
+				D03A24092F7318750049A3AA /* Sources */,
+				D03A240A2F7318750049A3AA /* Frameworks */,
+				D03A240B2F7318750049A3AA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D03A240F2F7318750049A3AA /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D03A24102F7318750049A3AA /* ADHD_ProjectUITests */,
+			);
+			name = ADHD_ProjectUITests;
+			packageProductDependencies = (
+			);
+			productName = ADHD_ProjectUITests;
+			productReference = D03A240D2F7318750049A3AA /* ADHD_ProjectUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		D03A24622F7337640049A3AA /* FocusWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D03A24792F7337690049A3AA /* Build configuration list for PBXNativeTarget "FocusWidgetExtension" */;
+			buildPhases = (
+				D03A245F2F7337640049A3AA /* Sources */,
+				D03A24602F7337640049A3AA /* Frameworks */,
+				D03A24612F7337640049A3AA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				D03A24692F7337640049A3AA /* FocusWidget */,
+			);
+			name = FocusWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = FocusWidgetExtension;
+			productReference = D03A24632F7337640049A3AA /* FocusWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D03A23EE2F73186E0049A3AA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					D03A23F52F73186E0049A3AA = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					D03A24022F7318750049A3AA = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = D03A23F52F73186E0049A3AA;
+					};
+					D03A240C2F7318750049A3AA = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = D03A23F52F73186E0049A3AA;
+					};
+					D03A24622F7337640049A3AA = {
+						CreatedOnToolsVersion = 26.3;
+					};
+				};
+			};
+			buildConfigurationList = D03A23F12F73186E0049A3AA /* Build configuration list for PBXProject "ADHD_Project" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D03A23ED2F73186E0049A3AA;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				D03A24462F732BD90049A3AA /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D03A23F72F73186E0049A3AA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D03A23F52F73186E0049A3AA /* ADHD_Project */,
+				D03A24022F7318750049A3AA /* ADHD_ProjectTests */,
+				D03A240C2F7318750049A3AA /* ADHD_ProjectUITests */,
+				D03A24622F7337640049A3AA /* FocusWidgetExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D03A23F42F73186E0049A3AA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D03A24012F7318750049A3AA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D03A240B2F7318750049A3AA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D03A24612F7337640049A3AA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D03A23F22F73186E0049A3AA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D03A23FF2F7318750049A3AA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D03A24092F7318750049A3AA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D03A245F2F7337640049A3AA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D03A24052F7318750049A3AA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D03A23F52F73186E0049A3AA /* ADHD_Project */;
+			targetProxy = D03A24042F7318750049A3AA /* PBXContainerItemProxy */;
+		};
+		D03A240F2F7318750049A3AA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D03A23F52F73186E0049A3AA /* ADHD_Project */;
+			targetProxy = D03A240E2F7318750049A3AA /* PBXContainerItemProxy */;
+		};
+		D03A24762F7337690049A3AA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D03A24622F7337640049A3AA /* FocusWidgetExtension */;
+			targetProxy = D03A24752F7337690049A3AA /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		D03A24152F7318750049A3AA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D03A24162F7318750049A3AA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D03A24182F7318750049A3AA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.shawntel.ADHD-Project";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D03A24192F7318750049A3AA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.shawntel.ADHD-Project";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D03A241B2F7318750049A3AA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.shawntel.ADHD-ProjectTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ADHD_Project.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ADHD_Project";
+			};
+			name = Debug;
+		};
+		D03A241C2F7318750049A3AA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.shawntel.ADHD-ProjectTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ADHD_Project.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ADHD_Project";
+			};
+			name = Release;
+		};
+		D03A241E2F7318750049A3AA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.shawntel.ADHD-ProjectUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ADHD_Project;
+			};
+			name = Debug;
+		};
+		D03A241F2F7318750049A3AA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.shawntel.ADHD-ProjectUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ADHD_Project;
+			};
+			name = Release;
+		};
+		D03A247A2F7337690049A3AA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FocusWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = FocusWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.shawntel.ADHD-Project.FocusWidget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D03A247B2F7337690049A3AA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FocusWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = FocusWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.shawntel.ADHD-Project.FocusWidget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D03A23F12F73186E0049A3AA /* Build configuration list for PBXProject "ADHD_Project" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D03A24152F7318750049A3AA /* Debug */,
+				D03A24162F7318750049A3AA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D03A24172F7318750049A3AA /* Build configuration list for PBXNativeTarget "ADHD_Project" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D03A24182F7318750049A3AA /* Debug */,
+				D03A24192F7318750049A3AA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D03A241A2F7318750049A3AA /* Build configuration list for PBXNativeTarget "ADHD_ProjectTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D03A241B2F7318750049A3AA /* Debug */,
+				D03A241C2F7318750049A3AA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D03A241D2F7318750049A3AA /* Build configuration list for PBXNativeTarget "ADHD_ProjectUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D03A241E2F7318750049A3AA /* Debug */,
+				D03A241F2F7318750049A3AA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D03A24792F7337690049A3AA /* Build configuration list for PBXNativeTarget "FocusWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D03A247A2F7337690049A3AA /* Debug */,
+				D03A247B2F7337690049A3AA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		D03A24462F732BD90049A3AA /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.11.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		D03A24472F732BDA0049A3AA /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D03A24462F732BD90049A3AA /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		D03A24492F732BDA0049A3AA /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D03A24462F732BD90049A3AA /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		D03A244B2F732BDA0049A3AA /* FirebaseDatabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D03A24462F732BD90049A3AA /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDatabase;
+		};
+		D03A244D2F732BDA0049A3AA /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D03A24462F732BD90049A3AA /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		D03A244F2F732BDA0049A3AA /* FirebaseInAppMessaging-Beta */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D03A24462F732BD90049A3AA /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseInAppMessaging-Beta";
+		};
+		D03A24512F732BDA0049A3AA /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D03A24462F732BD90049A3AA /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = D03A23EE2F73186E0049A3AA /* Project object */;
+}
